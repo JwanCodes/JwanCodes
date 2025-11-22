@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Jwan 👋
 
-<!--
-**JwanCodes/JwanCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student building my foundation in Cybersecurity and Computer Science.  
+This GitHub is where I'll document my learning, practice technical skills, and develop small projects.
 
-Here are some ideas to get you started:
+## 🔒 What I'm Learning
+- Cybersecurity fundamentals (Cisco)
+- Networking basics
+- Linux & command-line
+- Python programming
+- TryHackMe labs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚧 Current Projects
+- Password Strength Checker (Python)
+- Cybersecurity Learning Journey repository
+
+## 🎯 Goals for 2025
+- Complete Cisco Cybersecurity Essentials
+- Finish the TryHackMe Pre-Security path
+- Build a basic network scanner project
+- Strengthen my foundation in math and CS concepts
+
+## 📫 Connect
+Feel free to explore my repositories and follow my progress.
