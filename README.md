@@ -1,24 +1,27 @@
+# Cybersecurity Learning Journey
 # Hi, I'm Jwan 👋
 
-I'm a student building my foundation in Cybersecurity and Computer Science.  
-This GitHub is where I'll document my learning, practice technical skills, and develop small projects.
+I'm a student building my foundation in Cybersecurity and Computer Science. 
+This repository documents my structured learning path in cybersecurity and computer science,
+including coursework, labs, and small projects.
 
-## 🔒 What I'm Learning
-- Cybersecurity fundamentals (Cisco)
+## 📚 Learning Sources
+- Cisco Networking Academy
+- TryHackMe (Pre-Security)
+- Self-directed Python projects
+
+## 🧠 Skills Being Developed
+- Cybersecurity fundamentals
 - Networking basics
-- Linux & command-line
-- Python programming
-- TryHackMe labs
+- Linux & command line
+- Python scripting
+- Security thinking & documentation
 
-## 🚧 Current Projects
+## 🧪 Projects
 - Password Strength Checker (Python)
-- Cybersecurity Learning Journey repository
 
-## 🎯 Goals for 2025
-- Complete Cisco Cybersecurity Essentials
-- Finish the TryHackMe Pre-Security path
-- Build a basic network scanner project
-- Strengthen my foundation in math and CS concepts
+## 📌 Current Focus
+- Completing Cisco Intro to Cybersecurity
+- Finishing TryHackMe Pre-Security path
+- Building foundational Python security tools
 
-## 📫 Connect
-Feel free to explore my repositories and follow my progress.
